@@ -6,10 +6,6 @@ Definition:
 
  C’est une technique de développement de logiciel qui préconise d'écrire les tests unitaires avant d'écrire le code source d'un logiciel.
 
-Schema du cycle de developpement:
-
-
-
 A qui sert-il ?
 
 Ce mode de fonctionnement sert a tout développeur connaissant déjà la finalité de son projet. De plus le fait d’avoir des tests augmentent la confiance en sois du programmeur. Par exemple, le célèbre groupe AMAZON utilise se mode de fonctionnement.
