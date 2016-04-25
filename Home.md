@@ -1,6 +1,6 @@
 Test Driving Developpement (développement piloté par les tests)
 
-![](http://www.elinext.com/images/articles/1330077259jpg)
+
 
 Definition:
 
